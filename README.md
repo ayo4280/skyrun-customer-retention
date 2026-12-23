@@ -1,6 +1,6 @@
 # SkyRun Customer Retention: Cohort Analysis and RFM Segmentation
 
-Amdari internship project · Ayodele Sodiya · November 2026
+Amdari consulting project · Ayodele Sodiya · November 2026
 
 ## Business problem
 
